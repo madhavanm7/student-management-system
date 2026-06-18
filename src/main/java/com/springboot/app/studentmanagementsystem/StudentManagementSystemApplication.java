@@ -8,7 +8,7 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class StudentManagementSystemApplication implements CommandLineRunner {
+public class StudentManagementSystemApplication  {
 
     public static void main(String[] args) {
 
@@ -18,16 +18,4 @@ public class StudentManagementSystemApplication implements CommandLineRunner {
     @Autowired
     private StudentRepository studentRepository;
 
-
-    @Override
-    public void run(String... args) throws Exception {
-        Student s1 = new Student("Raj", "Mohan", "rajmohan@gmail.com");
-        studentRepository.save(s1);
-
-        Student s2 = new Student("Madhu", "Balan", "madhubalan@gmail.com");
-        studentRepository.save(s2);
-
-        Student s3 = new Student("Pradeep", "Kumar", "pradeepkumar@gmail.com");
-        studentRepository.save(s3);
-    }
 }
